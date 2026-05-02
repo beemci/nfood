@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Next.js
+.next/
+out/
+build/
+
+# Environnement (secrets)
+.env
+.env.local
+.env.production
+.env.development
+
+# Base de données locale
+*.db
+*.db-journal
+prisma/dev.db
+prisma/prod.db
+
+# Uploads (stockés sur le serveur, pas dans git)
+img/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.tsbuildinfo
+next-env.d.ts
